@@ -1,5 +1,3 @@
-# Prototype 1 - Game Design Journal
-
 **DESIGN QUESTION & MAIN IDEA**
 
 "*Does integrating a luck factor in a game makes the gameplay feel more rewarding for players?*"
