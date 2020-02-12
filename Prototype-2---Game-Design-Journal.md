@@ -1,5 +1,3 @@
-# Prototype 2 - Game Design Journal
-
 **DESIGN QUESTION & MAIN IDEA**
 
 "*Does using teleporters in a game makes the gameplay more fulfilling when in this type of setting?*"
