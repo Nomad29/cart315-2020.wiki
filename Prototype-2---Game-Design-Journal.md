@@ -1,4 +1,4 @@
-# Prototype 2 - Design Journal
+# Prototype 2 - Game Design Journal
 
 **DESIGN QUESTION & MAIN IDEA**
 
