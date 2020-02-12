@@ -1,4 +1,4 @@
-# Prototype 1 - Design Journal
+# Prototype 1 - Game Design Journal
 
 **DESIGN QUESTION & MAIN IDEA**
 
