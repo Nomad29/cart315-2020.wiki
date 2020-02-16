@@ -1,1 +1,23 @@
- .
+**DESIGN QUESTION & MAIN IDEA**
+
+"*Does using gravity as the main attraction in a game can make possible to create a more complex and yet enjoyable to play?*"
+
+This third prototype is built on the concept of the theory of relativity by Albert Einstein. This interactive vision of gravity was made possible by inserting the player on a planet, incarnating a good little robot trying to save its planet from alien invaders. All this made possible by using the robot and its jet-pack velocity that then affects his mass to be greater than the spaceships, thus making them repatriate by force while the planet made them grounded by its own massive mass. This idea could, and is used, for platform games, but in this case the latter could even be integrated in an RPG or even an arcade type of game. I found that using this complex ability more in game could help in developing spatial representation in players while still being entertaining.
+
+\
+**SURVEY FOR PLAYTESTERS**
+
+1. 
+2. 
+3. 
+4. 
+5. 
+
+\
+**PLAYTEST RESULTS**
+
+1. Coming soon.
+2. Coming soon.
+3. Coming soon.
+4. Coming soon.
+5. Coming soon.
