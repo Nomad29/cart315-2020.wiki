@@ -9,7 +9,7 @@ This third prototype is built on the concept of the theory of relativity by Albe
 
 1. How was your spatial representation's comprehension of the game? 
 2. Do you think that the gravity adds a positive or negative sense of complexity to the prototype? How?
-3. Was the gameplay intuitive even in its more basic form? Explain why.
+3. Even in its more basic of forms, was the gameplay intuitive? Explain why.
 4. Were the controls affecting the complexity, even though they were simple? Describe.
 5. Is there something that you would change to this prototype to make full use of the potential of gravity?
 
