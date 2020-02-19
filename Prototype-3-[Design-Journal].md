@@ -16,8 +16,8 @@ This third prototype is built on the concept of the theory of relativity by Albe
 \
 **PLAYTEST RESULTS**
 
-1. Coming soon.
-2. Coming soon.
-3. Coming soon.
-4. Coming soon.
-5. Coming soon.
+1. For this third prototype, the spatial representation’s comprehension was partly understood at first. It took a while for the majority to adjust to the view and comprehend the game, making some a bit confused for a short time. A playtester proposed that having the planet decorated could help feel the movements better from the character and another said to maybe change the camera attachment to the player instead. 
+2. Every playtesters were positive on the fact that the gravity made it more or less complex as the main objective was simple enough to this planet theme prototype. One player even stated that at first, he did not notice the gravity since the timer were pressuring him.
+3. As for the intuitiveness of the gameplay, every playtesters were on the same page to state that it was indeed intuitive – even saying that it was neat with smooth animations. Nevertheless, players took take to adjust a bit, but all of them figured out shortly by running around.
+4. For the first time in all of my playtested prototypes, playtesters were on the same wave length by agreeing to the controls being satisfying enough that they do not affect the complexity. Some playtesters added that the balls of smoke of the booster made it more interesting, instead of plain walking. Another said that the rotation was better then having to turn around while someone else stated that the control of the boost was misleading at first since the boost was the right mouse click and not the left one. 
+5. All the players liked the base idea, but some of them had idea to make it even better. One being to add retaliation from the aliens by making them come back to the planet for a second round or having certain new characters that could crash and cause some maybe. Furthermore, some proposed to add different type of ships that could be affected by the gravity differently or make the playable character jump to other planets.
